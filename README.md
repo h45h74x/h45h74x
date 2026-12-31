@@ -2,7 +2,8 @@
 
 Hi there 👋
 
-I'm a software developer, with an academic background in software Engineering and AI / Data Science. 
+I'm a software developer with an academic background in software engineering and AI / data science.
+
 Currently in love with:
 
 - .NET and Software Architecture
